@@ -1,5 +1,7 @@
 # [ESeCom] esForms
 
+![Banner](.wordpress-org/banner-1544x500.png)
+
 WordPress plugin by [ES eCommerce](https://es-ecommerce.de) to embed forms from [esForms](https://forms.esecom.de):
 
 - **Settings → esForms**: connect once (confirmation in esForms, read-only token)
