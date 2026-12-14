@@ -1,0 +1,305 @@
+# Copyright (C) 2026 ES eCommerce
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: [ESeCom] esForms 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/esecom-esforms\n"
+"Last-Translator: ES eCommerce <support@esecom.de>\n"
+"Language-Team: ES eCommerce <support@esecom.de>\n"
+"Language: de_DE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-14T17:53:26+01:00\n"
+"PO-Revision-Date: 2026-12-14 18:00+0100\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: esecom-esforms\n"
+
+#. Plugin Name of the plugin
+#: esecom-esforms.php
+#: includes/class-privacy.php:36
+msgid "[ESeCom] esForms"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: esecom-esforms.php
+msgid "https://github.com/esecom/wp-esforms"
+msgstr ""
+
+#. Description of the plugin
+#: esecom-esforms.php
+msgid "Embed your esForms forms in WordPress: connect once, then pick a form in the „esForms Form“ block or use a shortcode. GDPR-friendly, no cookies."
+msgstr "Formulare aus esForms in WordPress einbinden: einmal verbinden, dann das Formular im Block „esForms-Formular“ auswählen oder per Shortcode einfügen. DSGVO-freundlich, ohne Cookies."
+
+#. Author of the plugin
+#: esecom-esforms.php
+msgid "ES eCommerce"
+msgstr ""
+
+#. Author URI of the plugin
+#: esecom-esforms.php
+msgid "https://es-ecommerce.de"
+msgstr ""
+
+#: admin/class-settings-page.php:43
+#: admin/class-settings-page.php:44
+#: admin/class-settings-page.php:174
+msgid "esForms"
+msgstr "esForms"
+
+#: admin/class-settings-page.php:61
+msgid "Settings"
+msgstr "Einstellungen"
+
+#: admin/class-settings-page.php:183
+msgid "Connected"
+msgstr "Verbunden"
+
+#. translators: 1: name of the esForms customer, 2: host of esForms
+#: admin/class-settings-page.php:188
+#, php-format
+msgid "This website is connected with the forms of %1$s on %2$s."
+msgstr "Diese Website ist mit den Formularen von %1$s auf %2$s verbunden."
+
+#: admin/class-settings-page.php:194
+msgid "Add the block „esForms Form“ to a page and pick a form in the sidebar. For page builders or the classic editor use the shortcode:"
+msgstr "Füge auf einer Seite den Block „esForms-Formular“ ein und wähle das Formular in der Seitenleiste. Für Page-Builder oder den klassischen Editor gibt es den Shortcode:"
+
+#: admin/class-settings-page.php:196
+msgid "The connection can only read the names of your forms. Answers and contacts stay in esForms."
+msgstr "Die Verbindung kann nur die Namen deiner Formulare lesen. Antworten und Kontakte bleiben in esForms."
+
+#: admin/class-settings-page.php:200
+msgid "Disconnect"
+msgstr "Verbindung trennen"
+
+#: admin/class-settings-page.php:201
+msgid "Open esForms"
+msgstr "esForms öffnen"
+
+#: admin/class-settings-page.php:204
+#: admin/class-settings-page.php:218
+#: build/form/index.js:2
+msgid "Connect with esForms"
+msgstr "Mit esForms verbinden"
+
+#. translators: %s: host of esForms
+#: admin/class-settings-page.php:209
+#, php-format
+msgid "You will be sent to %s. Log in there and confirm. Afterwards the block offers your forms for selection."
+msgstr "Du wirst zu %s weitergeleitet. Melde dich dort an und bestätige. Danach bietet der Block deine Formulare zur Auswahl an."
+
+#: admin/class-settings-page.php:214
+msgid "Only an admin of your esForms account can confirm. The website can only read the names of your forms."
+msgstr "Bestätigen kann nur ein Admin deines esForms-Kontos. Die Website kann nur die Namen deiner Formulare lesen."
+
+#. translators: %s: link to esForms
+#: admin/class-settings-page.php:224
+#, php-format
+msgid "No esForms account yet? Learn more at %s."
+msgstr "Noch kein Konto bei esForms? Mehr dazu auf %s."
+
+#: admin/class-settings-page.php:229
+msgid "Without a connection you can still embed a form: enter its slug in the block or use the shortcode."
+msgstr "Auch ohne Verbindung kannst du ein Formular einbinden: Trage sein Kürzel im Block ein oder nutze den Shortcode."
+
+#: admin/class-settings-page.php:243
+msgid "Connected with esForms. You can now pick your forms in the block."
+msgstr "Mit esForms verbunden. Du kannst deine Formulare jetzt im Block auswählen."
+
+#: admin/class-settings-page.php:244
+msgid "Disconnected from esForms. Embedded forms stay visible."
+msgstr "Verbindung zu esForms getrennt. Eingebundene Formulare bleiben sichtbar."
+
+#: admin/class-settings-page.php:245
+msgid "Connecting was cancelled in esForms."
+msgstr "Das Verbinden wurde in esForms abgebrochen."
+
+#: admin/class-settings-page.php:246
+msgid "Connecting has expired or was started in another window. Please start again."
+msgstr "Das Verbinden ist abgelaufen oder wurde in einem anderen Fenster begonnen. Bitte starte es noch einmal."
+
+#: admin/class-settings-page.php:265
+msgid "You are not allowed to do this."
+msgstr "Das darfst du nicht."
+
+#: includes/class-client.php:45
+msgid "esForms sent an unexpected answer."
+msgstr "esForms hat unerwartet geantwortet."
+
+#: includes/class-client.php:125
+msgid "Not connected to esForms."
+msgstr "Nicht mit esForms verbunden."
+
+#. translators: %s: technical error message
+#: includes/class-client.php:170
+#, php-format
+msgid "esForms could not be reached: %s"
+msgstr "esForms ist nicht erreichbar: %s"
+
+#: includes/class-client.php:204
+msgid "The connection to esForms was removed. Please connect again."
+msgstr "Die Verbindung zu esForms wurde getrennt. Bitte verbinde neu."
+
+#: includes/class-client.php:206
+msgid "Your esForms account is locked or no longer active."
+msgstr "Dein esForms-Konto ist gesperrt oder nicht mehr freigeschaltet."
+
+#: includes/class-client.php:208
+msgid "The confirmation from esForms has expired. Please connect again."
+msgstr "Die Bestätigung aus esForms ist abgelaufen. Bitte verbinde noch einmal."
+
+#: includes/class-client.php:210
+msgid "Too many requests to esForms. Please try again in a minute."
+msgstr "Zu viele Anfragen an esForms. Bitte versuche es in einer Minute noch einmal."
+
+#. translators: %d: HTTP status code
+#: includes/class-client.php:214
+#, php-format
+msgid "esForms answered with an error (HTTP %d)."
+msgstr "esForms hat mit einem Fehler geantwortet (HTTP %d)."
+
+#: includes/class-privacy.php:34
+msgid "Forms on this website are provided by esForms, a service of ES eCommerce (https://es-ecommerce.de). When you open a page with a form, your browser loads the form from forms.esecom.de; your IP address is transmitted for this. What you enter in a form and send is processed by esForms on our behalf (data processing agreement) and passed on to us. esForms sets no cookies and does not track you."
+msgstr "Formulare auf dieser Website stellt esForms bereit, ein Dienst der ES eCommerce (https://es-ecommerce.de). Öffnest du eine Seite mit Formular, lädt dein Browser das Formular von forms.esecom.de; dabei wird deine IP-Adresse übertragen. Was du in ein Formular eingibst und absendest, verarbeitet esForms in unserem Auftrag (Auftragsverarbeitung) und gibt es an uns weiter. esForms setzt keine Cookies und verfolgt dich nicht."
+
+#: build/form/index.js:1
+msgid "paused"
+msgstr "pausiert"
+
+#: build/form/index.js:1
+msgid "not published"
+msgstr "nicht veröffentlicht"
+
+#: build/form/index.js:1
+msgid "Preview of the form"
+msgstr "Vorschau des Formulars"
+
+#: build/form/index.js:1
+#: build/form/index.js:2
+msgid "Form"
+msgstr "Formular"
+
+#: build/form/index.js:1
+msgid "Loading forms …"
+msgstr "Formulare werden geladen …"
+
+#. translators: %s: name of the esForms customer
+#: build/form/index.js:2
+#, js-format
+msgid "Forms of %s"
+msgstr "Formulare von %s"
+
+#: build/form/index.js:2
+msgid "Reload list"
+msgstr "Liste neu laden"
+
+#: build/form/index.js:2
+msgid "Form slug"
+msgstr "Kürzel des Formulars"
+
+#: build/form/index.js:2
+msgid "The slug is the last part of the form address, e.g. forms.esecom.de/f/abcd1234."
+msgstr "Das Kürzel ist der letzte Teil der Adresse des Formulars, z. B. forms.esecom.de/f/abcd1234."
+
+#: build/form/index.js:2
+msgid "Choose from list"
+msgstr "Aus der Liste wählen"
+
+#: build/form/index.js:2
+msgid "Enter slug manually"
+msgstr "Kürzel von Hand eingeben"
+
+#: build/form/index.js:2
+msgid "Display"
+msgstr "Darstellung"
+
+#: build/form/index.js:2
+msgid "In a frame"
+msgstr "Im Rahmen"
+
+#: build/form/index.js:2
+msgid "Adapt to the website"
+msgstr "An die Website anpassen"
+
+#: build/form/index.js:2
+msgid "Without a frame: the design from esForms is the default, your theme can change colours and fonts with CSS."
+msgstr "Ohne Rahmen: Die Gestaltung aus esForms gilt als Grundwert, dein Theme kann Farben und Schriften mit CSS ändern."
+
+#: build/form/index.js:2
+msgid "The form looks exactly as designed in esForms and adjusts its height. Your theme cannot change it."
+msgstr "Das Formular sieht aus wie in esForms gestaltet und passt seine Höhe selbst an. Dein Theme kann es nicht verändern."
+
+#: build/form/index.js:2
+msgid "In esForms"
+msgstr "In esForms"
+
+#: build/form/index.js:2
+msgid "Edit form"
+msgstr "Formular bearbeiten"
+
+#: build/form/index.js:2
+msgid "View answers"
+msgstr "Antworten ansehen"
+
+#: build/form/index.js:2
+msgid "This form is not published. Visitors see a notice from esForms instead."
+msgstr "Dieses Formular ist nicht veröffentlicht. Besucher sehen stattdessen einen Hinweis von esForms."
+
+#: build/form/index.js:2
+msgid "esForms Form"
+msgstr "esForms-Formular"
+
+#: build/form/index.js:2
+msgid "Choose a form."
+msgstr "Wähle ein Formular."
+
+#: build/form/index.js:2
+msgid "Enter the slug of a form or connect this website with esForms to choose from a list."
+msgstr "Trage das Kürzel eines Formulars ein oder verbinde diese Website mit esForms, um aus einer Liste zu wählen."
+
+#: build/form/block.json
+msgctxt "block title"
+msgid "esForms Form"
+msgstr "esForms-Formular"
+
+#: build/form/block.json
+msgctxt "block description"
+msgid "Shows a form from esForms: contact, newsletter, survey and more."
+msgstr "Zeigt ein Formular aus esForms: Kontakt, Newsletter, Umfrage und mehr."
+
+#: build/form/block.json
+msgctxt "block keyword"
+msgid "form"
+msgstr "formular"
+
+#: build/form/block.json
+msgctxt "block keyword"
+msgid "contact"
+msgstr "kontakt"
+
+#: build/form/block.json
+msgctxt "block keyword"
+msgid "newsletter"
+msgstr "newsletter"
+
+#: build/form/block.json
+msgctxt "block keyword"
+msgid "survey"
+msgstr "umfrage"
+
+#: build/form/block.json
+msgctxt "block keyword"
+msgid "formular"
+msgstr ""
+
+#: build/form/block.json
+msgctxt "block keyword"
+msgid "kontakt"
+msgstr ""
+
+#: build/form/block.json
+msgctxt "block keyword"
+msgid "umfrage"
+msgstr ""

@@ -1,0 +1,38 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "esecom-esforms/form",
+	"version": "1.0.0",
+	"title": "esForms Form",
+	"category": "widgets",
+	"icon": "feedback",
+	"description": "Shows a form from esForms: contact, newsletter, survey and more.",
+	"keywords": [ "form", "contact", "newsletter", "survey", "formular", "kontakt", "umfrage" ],
+	"textdomain": "esecom-esforms",
+	"attributes": {
+		"slug": {
+			"type": "string",
+			"default": ""
+		},
+		"mode": {
+			"type": "string",
+			"enum": [ "frame", "inline" ],
+			"default": "frame"
+		},
+		"title": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ],
+		"spacing": {
+			"margin": true,
+			"padding": true
+		}
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"render": "file:./render.php"
+}
