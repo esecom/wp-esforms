@@ -27,3 +27,12 @@
 		opacity: 0.7;
 	}
 }
+
+// Auswahl in Seitenleiste und Platzhalter: Links untereinander statt aneinander.
+.esecom-esforms-picker {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 8px;
+	width: 100%;
+}

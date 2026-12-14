@@ -9,7 +9,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-14T17:53:26+01:00\n"
+"POT-Creation-Date: 2026-12-14T19:27:07+01:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: esecom-esforms\n"
@@ -175,7 +175,6 @@ msgid "Preview of the form"
 msgstr ""
 
 #: build/form/index.js:1
-#: build/form/index.js:2
 msgid "Form"
 msgstr ""
 
@@ -207,6 +206,10 @@ msgstr ""
 
 #: build/form/index.js:2
 msgid "Enter slug manually"
+msgstr ""
+
+#: build/form/index.js:2
+msgid "Choose form"
 msgstr ""
 
 #: build/form/index.js:2

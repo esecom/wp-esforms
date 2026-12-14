@@ -143,7 +143,7 @@ export default function Edit( { attributes, setAttributes, isSelected } ) {
 	};
 
 	const picker = (
-		<>
+		<div className="esecom-esforms-picker">
 			{ connected && ! manual && (
 				<>
 					<ComboboxControl
@@ -195,13 +195,13 @@ export default function Edit( { attributes, setAttributes, isSelected } ) {
 						: __( 'Enter slug manually', 'esecom-esforms' ) }
 				</Button>
 			) }
-		</>
+		</div>
 	);
 
 	return (
 		<>
 			<InspectorControls>
-				<PanelBody title={ __( 'Form', 'esecom-esforms' ) }>
+				<PanelBody title={ __( 'Choose form', 'esecom-esforms' ) }>
 					{ picker }
 				</PanelBody>
 				<PanelBody title={ __( 'Display', 'esecom-esforms' ) }>

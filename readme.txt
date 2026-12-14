@@ -63,8 +63,11 @@ Yes, with the shortcode `[esforms form="slug"]`.
 
 == Screenshots ==
 
-1. Block with form selection and preview in the editor.
-2. Settings → esForms after connecting.
+1. The block „esForms Form“ with a live preview of the form and the settings in the sidebar.
+2. Pick the form from the list of your esForms forms; paused and unpublished forms are marked.
+3. The form on the website, adapted to the theme (no frame).
+4. Settings → esForms after connecting.
+5. Connecting: you confirm in esForms which website may list your forms.
 
 == Changelog ==
 

@@ -177,7 +177,6 @@ msgid "Preview of the form"
 msgstr "Vorschau des Formulars"
 
 #: build/form/index.js:1
-#: build/form/index.js:2
 msgid "Form"
 msgstr "Formular"
 
@@ -210,6 +209,10 @@ msgstr "Aus der Liste wählen"
 #: build/form/index.js:2
 msgid "Enter slug manually"
 msgstr "Kürzel von Hand eingeben"
+
+#: build/form/index.js:2
+msgid "Choose form"
+msgstr "Formular wählen"
 
 #: build/form/index.js:2
 msgid "Display"
